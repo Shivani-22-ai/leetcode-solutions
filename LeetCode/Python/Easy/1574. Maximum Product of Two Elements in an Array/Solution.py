@@ -1,9 +1,5 @@
 class Solution:
-    def maxProduct(self, nums: List[int]) -> int:
-        n = len(nums)
+    def maxProduct(self, nums: list[int]) -> int:
         nums.sort()
-        n1 = nums[n-1]
-        n2 = nums[n-2]
-        res = (n1-1)*(n2-1)
-        return res
-        
+        return (nums[-1]-1)*(nums[-2]-1)
+
