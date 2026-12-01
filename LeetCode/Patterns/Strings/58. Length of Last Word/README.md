@@ -8,8 +8,8 @@
 String
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 0 ms
+- **Memory:** 19.1 MB
 
 ---
 
@@ -19,7 +19,7 @@ Given a string  `s`  consisting of words and spaces, return  *the length of the 
 
 A  **word**  is a maximal substring consisting of non-space characters only.
 
-OriginalPython3 **Example 1:**
+**Example 1:**
 
 ```
 Input: s = "Hello World"
