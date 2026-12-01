@@ -6,7 +6,7 @@ class Solution:
         for i in s2:
             if i not in s1:
                 return i
-            if s2[i] < s1[i]:
+            if s2[i] > s1[i]:
                 return i
         
         
