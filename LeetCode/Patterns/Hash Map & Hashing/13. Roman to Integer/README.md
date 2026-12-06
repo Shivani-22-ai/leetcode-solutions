@@ -41,7 +41,7 @@ Roman numerals are usually written largest to smallest from left to right. Howev
 
 Given a roman numeral, convert it to an integer.
 
-OriginalPython3 **Example 1:**
+**Example 1:**
 
 ```
 Input: s = "III"
