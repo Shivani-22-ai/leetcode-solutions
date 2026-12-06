@@ -1,6 +1,6 @@
 # 📝 1071. Greatest Common Divisor of Strings (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/greatest-common-divisor-of-strings/)
+🔗 [Problem Link](https://leetcode.com/problems/greatest-common-divisor-of-strings)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
