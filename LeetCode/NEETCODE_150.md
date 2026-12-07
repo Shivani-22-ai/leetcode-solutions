@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 18 / 150 (12.0%)
+- **Completed:** 19 / 150 (12.7%)
 
 ---
 
@@ -58,7 +58,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Merge Two Sorted Lists
 - [ ] Reorder List
 - [ ] Remove Nth Node From End of List
-- [ ] Copy List with Random Pointer
+- [x] [Copy List with Random Pointer](./Python/Medium/138. Copy List with Random Pointer/)
 - [ ] Add Two Numbers
 - [x] [Linked List Cycle](./Python/Easy/141. Linked List Cycle/)
 - [ ] Find the Duplicate Number
