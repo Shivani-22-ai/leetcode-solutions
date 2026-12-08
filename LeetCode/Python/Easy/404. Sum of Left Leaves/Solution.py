@@ -10,7 +10,6 @@ class Solution:
             return 0
         if root.left == None and root.right == None:
             return 0
-        
         s = 0
         if root.left:
             if root.left.left == None and root.left.right == None:
