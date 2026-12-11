@@ -63,7 +63,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Linked List Cycle](./Python/Easy/141. Linked List Cycle/)
 - [ ] Merge Two Sorted Lists
 - [ ] Merge k Sorted Lists
-- [x] [Remove Nth Node From End of List](./Python/Medium/Remove Nth Node From End of List/)
+- [x] [Remove Nth Node From End of List](./Python/Medium/19. Remove Nth Node From End of List/)
 - [ ] Reorder List
 
 ### 📂 Matrix

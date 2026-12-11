@@ -19,8 +19,8 @@ class Solution:
         k = head
         prev = None
         i = 0
-        if tar == 0 and l == 1:
-            return None
+        if tar == 0:
+            return head.next
         while i<tar:
             prev = k
             k = k.next
