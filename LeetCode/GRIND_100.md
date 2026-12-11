@@ -47,7 +47,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Linked List Cycle](./Python/Easy/141. Linked List Cycle/)
 - [x] [Linked List Cycle II](./Python/Medium/142. Linked List Cycle II/)
 - [ ] Merge Two Sorted Lists
-- [x] [Remove Nth Node From End of List](./Python/Medium/Remove Nth Node From End of List/)
+- [x] [Remove Nth Node From End of List](./Python/Medium/19. Remove Nth Node From End of List/)
 - [ ] Intersection of Two Linked Lists
 - [ ] Add Two Numbers
 - [x] [Copy List with Random Pointer](./Python/Medium/138. Copy List with Random Pointer/)

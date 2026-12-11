@@ -17,7 +17,7 @@ class Solution:
         l = findlen(head)
         tar = l-n
         k = head
-        prev = head
+        prev = None
         i = 0
         if tar == 0 and l == 1:
             return None
