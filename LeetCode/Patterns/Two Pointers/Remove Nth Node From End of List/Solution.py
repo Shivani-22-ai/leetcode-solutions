@@ -19,7 +19,7 @@ class Solution:
         k = head
         prev = head
         i = 0
-        if tar == 0 and :
+        if tar == 0 and l == 1:
             return None
         while i<tar:
             prev = k
