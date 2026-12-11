@@ -57,7 +57,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Reverse Linked List
 - [ ] Merge Two Sorted Lists
 - [ ] Reorder List
-- [x] [Remove Nth Node From End of List](./Python/Medium/19. Remove Nth Node From End of List/)
+- [x] [Remove Nth Node From End of List](./Python/Medium/Remove Nth Node From End of List/)
 - [x] [Copy List with Random Pointer](./Python/Medium/138. Copy List with Random Pointer/)
 - [ ] Add Two Numbers
 - [x] [Linked List Cycle](./Python/Easy/141. Linked List Cycle/)
