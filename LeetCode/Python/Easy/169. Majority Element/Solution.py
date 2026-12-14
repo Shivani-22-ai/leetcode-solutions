@@ -7,9 +7,8 @@ class Solution:
                 c+=1
             else:
                 c-=1
-            if c == 0:
-                m = nums[i]
-                c+=1
+                if c <= 0:
+                    m = nums[i]
         return m
             
         
