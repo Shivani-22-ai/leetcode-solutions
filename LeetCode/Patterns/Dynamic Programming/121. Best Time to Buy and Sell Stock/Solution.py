@@ -1,6 +1,6 @@
 class Solution:
     def maxProfit(self, prices: list[int]) -> int:
-        minp = float('inf')
+        minp = prices[0]
         maxprofit = 0
         for i in prices:
             minp = min(minp,i)
