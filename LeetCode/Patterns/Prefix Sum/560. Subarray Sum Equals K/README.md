@@ -8,8 +8,8 @@
 Array, Hash Table, Prefix Sum
 
 ### 🚀 Performance
-- **Runtime:** 31 ms
-- **Memory:** 21.8 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
