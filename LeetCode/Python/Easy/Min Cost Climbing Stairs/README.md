@@ -1,6 +1,6 @@
 # 📝 Min Cost Climbing Stairs (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/min-cost-climbing-stairs)
+🔗 [Problem Link](https://leetcode.com/problems/min-cost-climbing-stairs/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
