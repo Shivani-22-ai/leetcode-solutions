@@ -4,7 +4,7 @@ class Solution:
         hm = Counter(s)
         if len(hm) <= k:
             return 0
-        else:
-            return min(hm.values())
+        freq = sorted(hm.values())
+        return sum(freq[:len(hm)-k])
 
         
