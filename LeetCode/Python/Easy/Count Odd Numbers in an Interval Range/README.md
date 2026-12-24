@@ -1,6 +1,6 @@
 # 📝 Count Odd Numbers in an Interval Range (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/?envType=problem-list-v2&envId=math)
+🔗 [Problem Link](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
