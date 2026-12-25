@@ -23,10 +23,9 @@ class Solution:
         while True:
             found = False
             for i in range(26):
-                child = root.c[i]
-                if child is not None and child.cnt == len(strs):
+                if root.c[i] != None and root.c[i].cnt == len(strs):
                     ans += chr(i + ord('a'))
-                    root = child
+                    root = root.c[i]
                     found = True
                     break
             if not found:

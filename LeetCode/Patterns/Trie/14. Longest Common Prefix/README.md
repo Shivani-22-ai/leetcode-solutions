@@ -8,8 +8,8 @@
 Array, String, Trie
 
 ### 🚀 Performance
-- **Runtime:** 6 ms
-- **Memory:** 19.3 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
