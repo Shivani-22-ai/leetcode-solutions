@@ -17,7 +17,7 @@ class Solution:
         self.root = Node()
         for i in strs:
             self.insert(i)
-        
+        if 
         root = self.root
         ans = ""
         while True:
