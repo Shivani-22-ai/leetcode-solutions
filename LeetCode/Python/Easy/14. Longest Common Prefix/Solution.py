@@ -10,14 +10,17 @@ class Solution:
             idx = ord(wrd[i]) - ord('a')
             if root.c[idx] == None:
                 root.c[idx] = Node()
-            root.cnt += 1
             root = root.c[idx]
+            root.cnt += 1
     
     def longestCommonPrefix(self, strs: list[str]) -> str:
         self.root = Node()
         for i in strs:
             self.insert(i)
-        
+
+        if not strs:
+            return ""
+
         root = self.root
         ans = ""
         while True:
