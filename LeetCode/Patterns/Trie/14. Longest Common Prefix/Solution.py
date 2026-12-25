@@ -18,9 +18,6 @@ class Solution:
         for i in strs:
             self.insert(i)
 
-        if not strs:
-            return ""
-
         root = self.root
         ans = ""
         while True:
