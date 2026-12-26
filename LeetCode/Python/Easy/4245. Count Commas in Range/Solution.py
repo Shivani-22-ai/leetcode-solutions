@@ -6,5 +6,4 @@ class Solution:
             return n - 1000 + 1
         if n <= 99999:
             return  n - 1000 + 1
-        else:
-            return n - 100000 + 1
+        return n - 1000 + 1
