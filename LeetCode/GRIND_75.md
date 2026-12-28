@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 16 / 75 (21.3%)
+- **Completed:** 17 / 75 (22.7%)
 
 ---
 
@@ -24,7 +24,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 ### 📂 Binary
 - [ ] Sum of Two Integers
 - [x] [Number of 1 Bits](./Python/Easy/191. Number of 1 Bits/)
-- [ ] Counting Bits
+- [x] [Counting Bits](./Python/Easy/Counting Bits/)
 - [x] [Missing Number](./Python/Easy/268. Missing Number/)
 - [x] [Reverse Bits](./Python/Easy/Reverse Bits/)
 

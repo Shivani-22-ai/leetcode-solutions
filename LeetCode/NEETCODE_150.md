@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 25 / 150 (16.7%)
+- **Completed:** 26 / 150 (17.3%)
 
 ---
 
@@ -171,7 +171,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 ### 📂 Bit Manipulation
 - [x] [Single Number](./Python/Easy/136. Single Number/)
 - [x] [Number of 1 Bits](./Python/Easy/191. Number of 1 Bits/)
-- [ ] Counting Bits
+- [x] [Counting Bits](./Python/Easy/Counting Bits/)
 - [x] [Reverse Bits](./Python/Easy/Reverse Bits/)
 - [x] [Missing Number](./Python/Easy/268. Missing Number/)
 - [ ] Sum of Two Integers
