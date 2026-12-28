@@ -1,6 +1,6 @@
 # 📝 Counting Bits (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/counting-bits)
+🔗 [Problem Link](https://leetcode.com/problems/counting-bits/?envType=problem-list-v2&envId=dynamic-programming)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
