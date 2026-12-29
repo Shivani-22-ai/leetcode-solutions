@@ -1,6 +1,6 @@
 # 📝 Detect Capital (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/detect-capital/?envType=problem-list-v2&envId=string)
+🔗 [Problem Link](https://leetcode.com/problems/detect-capital)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
