@@ -1,6 +1,6 @@
 # 📝 Find Center of Star Graph (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/find-center-of-star-graph)
+🔗 [Problem Link](https://leetcode.com/problems/find-center-of-star-graph/?envType=daily-question&envId=2026-12-31)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
