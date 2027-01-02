@@ -1,14 +1,19 @@
 class Solution:
     def secondHighest(self, s: str) -> int:
-        arr = []
+        fir = -1
+        sec = -1
         for i in s:
             if i.isdigit():
-                arr.append(i)
-        s = set(arr)
-        if(len(s)==1 or len(s)==0):
+                if int(i) > fir:
+                    sec = fir
+                    fir = int(i)
+                    continue
+                if int(i) > sec:
+                    sec = int(i)
+        if fir == sec:
             return -1
-        m = sorted(s)[-2]
-        return int(m)
+        return sec
+
             
 
 
